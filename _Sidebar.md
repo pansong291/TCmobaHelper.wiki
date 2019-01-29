@@ -1,3 +1,4 @@
+[首页](https://github.com/pansong291/TCmobaHelper/wiki)
 ## 常规
 * [使用帮助](https://github.com/pansong291/TCmobaHelper/wiki/%E4%BD%BF%E7%94%A8%E5%B8%AE%E5%8A%A9)
 * 常见问题
