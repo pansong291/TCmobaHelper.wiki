@@ -1,5 +1,6 @@
 [首页](https://github.com/pansong291/TCmobaHelper/wiki)
 ## 常规
+* [下载地址](https://www.lanzous.com/b555793)
 * 使用帮助
   * [教程一](https://github.com/pansong291/TCmobaHelper/wiki/%E6%95%99%E7%A8%8B%E4%B8%80)
   * [教程二](https://github.com/pansong291/TCmobaHelper/wiki/%E6%95%99%E7%A8%8B%E4%BA%8C)
