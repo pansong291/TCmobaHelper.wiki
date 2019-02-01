@@ -1,7 +1,7 @@
 [首页](https://github.com/pansong291/TCmobaHelper/wiki)
 ## 常规
 * 使用帮助
-  * [教程一](#)
+  * [教程一](https://github.com/pansong291/TCmobaHelper/wiki/%E6%95%99%E7%A8%8B%E4%B8%80)
   * [教程二](https://github.com/pansong291/TCmobaHelper/wiki/%E6%95%99%E7%A8%8B%E4%BA%8C)
 * 常见问题
   * [如何在不删除曲线的情况下隐藏曲线？](https://github.com/pansong291/TCmobaHelper/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#a1)
