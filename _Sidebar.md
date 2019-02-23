@@ -14,5 +14,6 @@
   * [导入备份会覆盖当前已有数据吗？](https://github.com/pansong291/TCmobaHelper/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#a7)
   * [使用本软件会在手机里残留哪些文件？](https://github.com/pansong291/TCmobaHelper/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#a8)
 ## 联系方式
+* 酷安: [评论&反馈](https://www.coolapk.com/feed/9766824)，[个人主页](https://www.coolapk.com/u/515359)
 * 邮箱: pansong291@sina.com
 * QQ: 1908701778 (小号，不常在)
